@@ -1,0 +1,8 @@
+requests
+scrapy
+nltk
+spacy
+matplotlib
+scikit-learn
+pandas
+seaborn
